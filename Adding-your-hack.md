@@ -19,4 +19,4 @@ public override void OnInitialized()
 }
 ```
 
-An on/off toggle setting is automatically defined for your hack in Main Menu->Mods->Configuration Manager.
+An on/off toggle setting is automatically defined for your hack in Main Menu->Setttings->Mods->Kerbal Life Hacks
